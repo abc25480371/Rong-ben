@@ -1,4 +1,4 @@
-# 我的密码本 (Password Vault)
+# 容本 (Password Vault)
 
 一个用 Python + Flet 写的本地密码管理软件，**一套代码同时构建 Windows 电脑版 和 Android 手机版**。
 设计参考 GitHub 高星项目 KeePassXC（29.5k 星）：完全离线、本地加密、不联网。
